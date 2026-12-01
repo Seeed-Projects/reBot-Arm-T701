@@ -194,6 +194,17 @@ CAN-bus joint actuators.
 - Layer height: 0.2 mm, nozzle: 0.4 mm
 - Cable guides and non-cosmetic mounts: PETG or PETG-CF, 30%+ infill
 
+### 📷 Camera Brackets for the Basic Version
+
+The Basic version does not include cameras. Use these printed brackets to add RealSense cameras.
+
+| Part Description | Image | File Name | Material | Qty | Notes |
+|----------|------|--------|------|----------|------|
+| Intel RealSense D405 Wrist Camera Bracket | <img src="./3D_Printed_Parts/images/Part_01_D405_Wrist_Camera_Bracket.png" width="80" alt="D405 wrist bracket CAD preview"> | [Part_01_D405_Wrist_Camera_Bracket.step](./3D_Printed_Parts/Part_01_D405_Wrist_Camera_Bracket.step) | — | 2 PCS (1 per arm) | Per arm: two M3 × 8 socket head cap screws secure the bracket to the wrist assembly, and two M3 × 6 socket head cap screws secure the camera to the bracket. |
+| Intel RealSense D435i Head Camera Bracket | <img src="./3D_Printed_Parts/images/Part_01_D435i_Head_Camera_Bracket.png" width="80" alt="D435i head bracket CAD preview"> | [Part_01_D435i_Head_Camera_Bracket.step](./3D_Printed_Parts/Part_01_D435i_Head_Camera_Bracket.step) | — | 1 PC | First secure the camera to the bracket with two M3 × 8 countersunk screws. Then secure the bracket to the front of the torso column with four M3 × 10 countersunk screws. |
+
+See the [T701 HT Quick Start](https://wiki.seeedstudio.com/rebot_t701_ht_getting_started/) for installation photos.
+
 ---
 
 ## 🤏 Gripper Fingers

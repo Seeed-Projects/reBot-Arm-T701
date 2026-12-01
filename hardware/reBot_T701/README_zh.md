@@ -194,6 +194,17 @@ CAN 总线关节电机。
 - 层高 0.2 mm，喷嘴 0.4 mm
 - 线缆导向件与非外观支架：PETG 或 PETG-CF，填充 ≥30%
 
+### 📷 Basic 版相机加装支架
+
+Basic 版不附带相机。加装 RealSense 相机时使用下列打印支架。
+
+| 零件描述 | 参考图 | 文件名 | 材质 | 数量 | 备注 |
+|----------|------|--------|------|----------|------|
+| Intel RealSense D405 腕部相机支架 | <img src="./3D_Printed_Parts/images/Part_01_D405_Wrist_Camera_Bracket.png" width="80" alt="D405 腕部支架 CAD 预览"> | [Part_01_D405_Wrist_Camera_Bracket.step](./3D_Printed_Parts/Part_01_D405_Wrist_Camera_Bracket.step) | — | 2 PCS（每侧 1 件） | 每侧用两颗 M3 × 8 杯头螺丝将支架固定到腕部结构，再用两颗 M3 × 6 杯头螺丝将相机固定到支架。 |
+| Intel RealSense D435i 头部相机支架 | <img src="./3D_Printed_Parts/images/Part_01_D435i_Head_Camera_Bracket.png" width="80" alt="D435i 头部支架 CAD 预览"> | [Part_01_D435i_Head_Camera_Bracket.step](./3D_Printed_Parts/Part_01_D435i_Head_Camera_Bracket.step) | — | 1 PC | 先用两颗 M3 × 8 沉头螺丝将相机固定到支架，再用四颗 M3 × 10 沉头螺丝将支架固定到躯干立柱正面。 |
+
+安装配图见 [T701 HT 快速开始](https://wiki.seeedstudio.com/cn/rebot_t701_ht_getting_started/)。
+
 ---
 
 ## 🤏 夹爪手指

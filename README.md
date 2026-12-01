@@ -127,6 +127,8 @@ Meanwhile, see what the community built with its predecessor, the [reBot Arm B60
 
 *Submit your project via PR or reach us on [Discord](https://discord.gg/AbGuqJhDpQ) — welcome to become a contributor!*
 
+- [T701 held-socket insertion in MuJoCo with batchplan 0.15](https://github.com/google-deepmind/mujoco/discussions/4016) uses one arm to hold the socket and the other to insert the part. The discussion includes the demo GIF.
+
 ## 🙌 Acknowledgments and Contributors
 
 The path of open source is never lonely. The reBot Arm T701 would not exist without the support of Seeed Studio and the global open-source community.

@@ -64,6 +64,14 @@ T701 is our answer. A torso, two 7-DOF arms, two grippers, head and wrist vision
 
 ## 📸 Gallery
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=ZgLC2GeovZ0">
+    <img src="./media/T701_teleoperation_maker_faire_2026.jpg" width="800" alt="An operator uses two handheld controllers to move both arms of the reBot Arm T701-HT">
+    <br>
+    <strong>▶ Watch on YouTube · T701-HT dual-arm teleoperation at Maker Faire Shenzhen 2026</strong>
+  </a>
+</p>
+
 | | | | |
 | :---: | :---: | :---: | :---: |
 | <img src="./media/T701_render_05.png" width="220"> | <img src="./media/T701_render_08.png" width="220"> | <img src="./media/T701_render_11.png" width="220"> | <img src="./media/T701_render_14.png" width="220"> |

@@ -64,6 +64,14 @@ T701 就是我们的答案 —— 一具躯干、两条 7 自由度手臂、两�
 
 ## 📸 图库
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=ZgLC2GeovZ0">
+    <img src="./media/T701_teleoperation_maker_faire_2026.jpg" width="800" alt="操作员用两个手柄同步控制 reBot Arm T701-HT 的双臂">
+    <br>
+    <strong>▶ 在 YouTube 观看 · 2026 深圳 Maker Faire 现场演示 T701-HT 双臂遥操作</strong>
+  </a>
+</p>
+
 | | | | |
 | :---: | :---: | :---: | :---: |
 | <img src="./media/T701_render_05.png" width="220"> | <img src="./media/T701_render_08.png" width="220"> | <img src="./media/T701_render_11.png" width="220"> | <img src="./media/T701_render_14.png" width="220"> |
